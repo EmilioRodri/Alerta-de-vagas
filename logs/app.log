@@ -1,0 +1,8 @@
+2026-01-12 13:54:23,607 - INFO - 🤖 SISTEMA DE ALERTA DE VAGAS INICIADO
+2026-01-12 13:54:23,607 - INFO - ⏱️  Configurado para rodar a cada 30 minutos.
+2026-01-12 13:54:23,609 - INFO - 🔎 Iniciando varredura de vagas...
+2026-01-12 13:54:26,904 - INFO - 😴 Nenhuma vaga nova encontrada neste ciclo.
+2026-01-12 14:01:04,381 - INFO - 🤖 SISTEMA DE ALERTA DE VAGAS INICIADO
+2026-01-12 14:01:04,381 - INFO - ⏱️  Configurado para rodar a cada 30 minutos.
+2026-01-12 14:01:04,382 - INFO - 🔎 Iniciando varredura de vagas...
+2026-01-12 14:01:07,608 - INFO - 😴 Nenhuma vaga nova encontrada neste ciclo.

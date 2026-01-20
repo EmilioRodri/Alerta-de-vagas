@@ -1,0 +1,16 @@
+# Ambientes virtuais
+venv/
+env/
+.env
+
+# Compilados do Python (o equivalente aos .class do Java)
+__pycache__/
+*.py[cod]
+
+# Arquivos de sistema e IDE
+.DS_Store
+.vscode/
+
+# Banco de dados local (para não sobrescrever o dos outros)
+*.db
+*.sqlite3
